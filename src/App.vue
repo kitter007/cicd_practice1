@@ -1,6 +1,8 @@
 <script setup>
 import { computed, onMounted, onUnmounted, ref } from 'vue'
 
+import PlaceCard from './components/PlaceCard.vue'
+
 const heroImage =
   'https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Sunrise_Doi_Samer_Dao_Sri_Nan_National_Park.jpg/1280px-Sunrise_Doi_Samer_Dao_Sri_Nan_National_Park.jpg'
 
@@ -1228,6 +1230,7 @@ onUnmounted(() => {
       </button>
     </div>
   </div>
+  <PlaceCard/>
 </template>
 
 <style>
